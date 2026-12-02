@@ -10,4 +10,4 @@ resources:
 - service.yaml
 images:
 - name: scgskku/cse-undergrad-gp-manage
-  newTag: 8e388d16c131f203d54fd2a70bd7a0873cac9c61
+  newTag: 64f0a37ef5cec68b86d71c9bf15c2f9febabaf04
